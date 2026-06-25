@@ -131,5 +131,3 @@ Get your **free API key** at: [console.groq.com](https://console.groq.com)
 ---
 
 ⭐ **If you found this project helpful, please give it a star!**
-
-
