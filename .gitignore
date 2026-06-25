@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+
+# API Keys - Never Upload!
+.env
+
+# Big Data Files
+data/
+archive.zip
+archive/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code Settings
+.vscode/
+
+# Windows
+Thumbs.db
